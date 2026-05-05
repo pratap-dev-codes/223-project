@@ -1,0 +1,259 @@
+.publisher-main {
+    padding: 1.5rem;
+    padding-bottom: 80px;
+}
+
+.publisher-actions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.publisher-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.publisher-btn i {
+    font-size: 1.2rem;
+}
+
+.publisher-btn.primary {
+    background-color: var(--primary);
+    color: white;
+}
+
+.publisher-btn.secondary {
+    background-color: #e0e0e0;
+    color: var(--text);
+}
+
+.publisher-btn:hover {
+    transform: translateY(-3px);
+}
+
+.publisher-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+    padding: 0.8rem 1.2rem;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    position: relative;
+}
+
+.tab-btn.active {
+    color: var(--primary);
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary);
+}
+
+.tasks-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.task-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.2rem;
+    box-shadow: var(--shadow);
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.task-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.task-status {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+}
+
+.task-status.active {
+    background-color: var(--light);
+    color: var(--secondary);
+}
+
+.task-status.pending {
+    background-color: #fff3e0;
+    color: #ff9800;
+}
+
+.task-status.completed {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.task-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.task-reward {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.task-progress {
+    margin-bottom: 1rem;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+    font-size: 0.8rem;
+}
+
+.progress-bar {
+    height: 6px;
+    background-color: #e0e0e0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--primary);
+    border-radius: 3px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.action-btn.view {
+    background-color: var(--light);
+    color: var(--secondary);
+}
+
+.action-btn.edit {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.action-btn.delete {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+
+/* Task Details Modal Styles */
+.submission-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.submission-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.submission-details {
+    flex: 1;
+}
+
+.submission-details h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+}
+
+.submission-details p {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.submission-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.submission-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.approve-btn {
+    background-color: var(--light);
+    color: var(--secondary);
+}
+
+.reject-btn {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+
+@media (min-width: 768px) {
+    .tasks-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .publisher-actions {
+        flex-direction: row;
+    }
+}
